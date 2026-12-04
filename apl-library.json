@@ -1,0 +1,20 @@
+{
+  "name": "mkdocs_section_index",
+  "package": "mkdocs-section-index",
+  "version": "1.0.0",
+  "title": "مكتبة mkdocs_section_index — مكتبة mkdocs_section_index للغة APL للغة APL",
+  "description": "مكتبة mkdocs_section_index للغة APL. كلمات عربية للغة APL تلف حزمة mkdocs_section_index.",
+  "entry": "mkdocs_section_index_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "mkdocs-section-index"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "mkdocs_section_index"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-mkdocs_section_index"
+}
