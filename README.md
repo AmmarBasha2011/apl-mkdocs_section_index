@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة mkdocs_section_index للغة APL
 
 مكتبة mkdocs_section_index للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `mkdocs_section_index`.
